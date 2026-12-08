@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Lettera di accompagnamento · Berlino Impro Gutschein</title>
+<!--
+  Sorgente di public/gutschein/lettera-gutschein.pdf (A4).
+  Ricostruita dal PDF originale con le stesse posizioni: ogni riga di testo è
+  posizionata sulla sua linea di base (coordinate in px CSS, 1 px = 0,75 pt).
+  Font di sistema macOS: DIN Condensed Bold e Helvetica Neue.
+  Rigenera il PDF con:  node design/gutschein-lettera/build.mjs
+-->
+<style>
+  @page { size: A4; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  svg { display: block; width: 210mm; height: 297mm; }
+  .din { font-family: "DIN Condensed", sans-serif; font-weight: 700; }
+  .hn { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .rosso { fill: #d00000; }
+  .ink { fill: #111111; }
+  .kicker { font-size: 14.66px; letter-spacing: 2.64px; }
+  .h1 { font-size: 61.33px; }
+  .intro { font-size: 14.66px; }
+  .sez { font-size: 18.66px; letter-spacing: 2.24px; }
+  .num { font-size: 22.66px; }
+  .tit { font-size: 16px; font-weight: 700; }
+  .body { font-size: 13.33px; }
+  .b { font-weight: 700; }
+  .i { font-style: italic; }
+  .foot { font-size: 16px; letter-spacing: 1.28px; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 793.7 1122.5">
+  <rect width="793.7" height="1122.5" fill="#fff"/>
+
+  <!-- intestazione -->
+  <text class="din rosso kicker" x="75.58" y="75">BERLINO ITALIA IMPROV · DA REGALARE</text>
+  <text class="din ink h1" x="75.58" y="137">HAI IN MANO</text>
+  <text class="din ink h1" x="75.58" y="194">QUALCOSA DI SPECIALE.</text>
+
+  <text class="hn ink intro" x="75.58" y="248">Quel token di metallo non è un biglietto qualsiasi: è un Gutschein di Berlino Italia</text>
+  <text class="hn ink intro" x="75.58" y="269">Improv. Qualcuno ha pensato a te e ha deciso di regalarti un'esperienza, non un</text>
+  <text class="hn ink intro" x="75.58" y="290">oggetto da dimenticare in un cassetto.</text>
+
+  <!-- segni per il cartoncino -->
+  <g fill="#999999">
+    <rect x="0" y="374" width="19" height="1"/>
+    <rect x="775" y="374" width="19" height="1"/>
+    <rect x="0" y="748" width="19" height="1"/>
+    <rect x="775" y="748" width="19" height="1"/>
+  </g>
+  <image href="gutschein-card.jpg" x="236" y="457" width="321" height="208" preserveAspectRatio="none"/>
+
+  <!-- cosa puoi farci -->
+  <text class="din rosso sez" x="75.58" y="786">COSA PUOI FARCI</text>
+
+  <text class="din rosso num" x="75.58" y="814">01</text>
+  <text class="hn ink tit" x="75.58" y="838">Una serata a teatro, in due.</text>
+  <text class="hn ink body" x="75.58" y="862">Vieni a vedere uno dei nostri spettacoli di</text>
+  <text class="hn ink body" x="75.58" y="880">improvvisazione portando qualcuno con te. Un</text>
+  <text class="hn ink body" x="75.58" y="899">token, due posti.</text>
+
+  <text class="din rosso num" x="415.73" y="814">02</text>
+  <text class="hn ink tit" x="415.73" y="838">Una lezione.</text>
+  <text class="hn ink body" x="415.73" y="862">Partecipa a una delle nostre lezioni di</text>
+  <text class="hn ink body" x="415.73" y="880">improvvisazione. Non serve nessuna esperienza:</text>
+  <text class="hn ink body" x="415.73" y="899">se sai respirare e dire «sì», sei a posto.</text>
+
+  <!-- come si usa -->
+  <text class="din rosso sez" x="75.58" y="930">COME SI USA</text>
+  <text class="hn ink body" x="75.58" y="956">Scrivici in anticipo per scegliere lo spettacolo o la lezione e dicci che hai un Gutschein. Porta il token con te</text>
+  <text class="hn ink body" x="75.58" y="975">quando vieni. Non ha scadenza (<tspan class="i">Kein Ablaufdatum</tspan>): usalo quando vuoi.</text>
+  <text class="hn ink body b" x="75.58" y="1000" letter-spacing="0.27">berlinoitaliaimprov@gmail.com</text>
+  <text class="hn ink body" x="278.22" y="1000" xml:space="preserve">  ·  WhatsApp </text>
+  <text class="hn ink body b" x="362.69" y="1000" letter-spacing="0.27">+49 163 9192451</text>
+
+  <!-- piede -->
+  <rect x="76" y="1052" width="642" height="1" fill="#111111"/>
+  <text class="din ink foot" x="75.58" y="1074">NON C'È UN MODO GIUSTO DI COMINCIARE. BASTA COMINCIARE.</text>
+</svg>
+</body>
+</html>
