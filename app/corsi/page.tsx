@@ -41,6 +41,13 @@ const corsi = [
     quando: "Mercoledì 19:00 – 21:30, dal 6 gennaio",
     dove: "Boxhagener Straße 18",
   },
+  {
+    livello: "Allenamento",
+    testo:
+      "Il sabato pomeriggio per tenersi in esercizio. Si può venire anche a un singolo incontro.",
+    quando: "Sabato 14:00 – 17:00",
+    dove: `${site.venues.corsiSab.name}, ${site.venues.corsiSab.address}`,
+  },
 ];
 
 export default async function CorsiPage() {
@@ -197,7 +204,7 @@ export default async function CorsiPage() {
           <div className="grid gap-1 border-b-2 border-ink py-4 sm:grid-cols-[210px_1fr] sm:gap-5">
             <dt className="font-display font-semibold uppercase tracking-[0.08em]">Sabato</dt>
             <dd>
-              14:00 – 16:00 · {site.venues.corsiSab.name} · {site.venues.corsiSab.address}
+              14:00 – 17:00 · {site.venues.corsiSab.name} · {site.venues.corsiSab.address}
             </dd>
           </div>
           <div className="grid gap-1 border-b-2 border-ink py-4 sm:grid-cols-[210px_1fr] sm:gap-5">
