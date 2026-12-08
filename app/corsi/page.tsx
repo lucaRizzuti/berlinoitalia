@@ -19,6 +19,30 @@ export const metadata: Metadata = {
 
 export const revalidate = 3600;
 
+/** Corsi del semestre gennaio-giugno 2027. */
+const corsi = [
+  {
+    livello: "Base",
+    testo: "Per chi comincia. Non serve nessuna esperienza.",
+    quando: "Lunedì 19:30 – 22:00, dal 4 gennaio",
+    dove: `${site.venues.corsiLun.name}, ${site.venues.corsiLun.address}`,
+  },
+  {
+    livello: "Intermedio",
+    testo:
+      "Se hai un po' di esperienza di teatro, puoi provare da qui. Si lavora su personaggio, relazioni ed emozioni.",
+    quando: "Martedì 19:30 – 22:00, dal 5 gennaio",
+    dove: "Franz-Mehring-Platz 1, 10243 Berlin",
+  },
+  {
+    livello: "Avanzato",
+    testo:
+      "Per chi ha già esperienza di improvvisazione. Long form narrativa e format originali.",
+    quando: "Mercoledì 19:00 – 21:30, dal 6 gennaio",
+    dove: "Boxhagener Straße 18",
+  },
+];
+
 export default async function CorsiPage() {
   const lezioni = await getLezioni();
 
@@ -109,6 +133,43 @@ export default async function CorsiPage() {
             qui, quasi senza accorgersene, comincia a colmarle.
           </p>
           <p className="mt-3 max-w-2xl">Ma soprattutto si ride.</p>
+        </div>
+      </Container>
+
+      {/* CORSI DA GENNAIO */}
+      <Container className="pb-16">
+        <SectionHeading color="blu" kicker="Se vuoi continuare">
+          I corsi da gennaio
+        </SectionHeading>
+        <p className="max-w-2xl text-lg">
+          Da gennaio a giugno puoi anche iscriverti a un corso: un incontro a settimana, con un
+          gruppo che resta il più possibile lo stesso e cresce insieme.
+        </p>
+        <dl className="mt-8 border-t-2 border-ink">
+          {corsi.map((corso) => (
+            <div
+              key={corso.livello}
+              className="grid gap-1 border-b-2 border-ink py-5 sm:grid-cols-[210px_1fr] sm:gap-5"
+            >
+              <dt className="font-display font-semibold uppercase tracking-[0.08em]">
+                {corso.livello}
+              </dt>
+              <dd>
+                <p className="max-w-2xl">{corso.testo}</p>
+                <p className="mt-2 text-sm">
+                  {corso.quando} · {corso.dove}
+                </p>
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-6 max-w-2xl">
+          Per intermedio e avanzato i posti sono su conferma. Scrivici per sapere tutto il resto.
+        </p>
+        <div className="mt-6">
+          <Button href={site.contact.whatsappUrl} external variant="blu">
+            Scrivici su WhatsApp
+          </Button>
         </div>
       </Container>
 

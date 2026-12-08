@@ -35,7 +35,7 @@ export const site = {
     },
     corsiLun: {
       name: "HOTEL CONTINENTAL Art Space in Exile",
-      address: "Elsenstraße 87, 12435 Berlin",
+      address: "Elsenstraße 88, 12435 Berlin",
     },
     corsiSab: {
       name: "TheaterHaus Mitte",
