@@ -20,7 +20,7 @@ export const site = {
   social: {
     instagram: "https://www.instagram.com/berlinoitalia",
     facebook: "https://www.facebook.com/berlino.italia",
-    youtube: "https://www.youtube.com/@berlinoitaliaimprov1498",
+    youtube: "https://www.youtube.com/@berlinoitalia",
     meetup: "https://www.meetup.com/berlino-italia-improv/",
   },
 
