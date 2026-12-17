@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/chi-siamo",
     "/corsi",
+    "/italienisch-theater-berlin",
     "/spettacoli",
     "/eventi",
     "/video",
