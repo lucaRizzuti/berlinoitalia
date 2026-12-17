@@ -24,7 +24,7 @@ const archivo = Archivo({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} · Scuola di Improvvisazione Teatrale in Italiano a Berlino`,
+    default: "Improvvisazione teatrale in italiano a Berlino · Berlino Italia",
     template: `%s · ${site.name}`,
   },
   description: site.description,
