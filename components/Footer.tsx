@@ -21,6 +21,14 @@ export function Footer() {
           >
             ImprOroscopo
           </Link>
+          <br />
+          <Link
+            href="/italienisch-theater-berlin"
+            lang="de"
+            className="kicker mt-3 inline-block text-paper/70 hover:text-paper"
+          >
+            Italienisch sprechen beim Improtheater
+          </Link>
         </div>
 
         <div className="text-sm leading-8 text-paper/75">

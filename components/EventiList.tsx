@@ -1,9 +1,14 @@
 import { Button } from "./Button";
 import type { Evento } from "@/lib/eventi";
-import { dateParts, formatTime } from "@/lib/format";
+import { dateParts, formatTime, type Locale } from "@/lib/format";
 
-function Row({ e, dark }: { e: Evento; dark: boolean }) {
-  const d = dateParts(e.start);
+const etichette = {
+  it: { lezione: "Prenota", spettacolo: "Biglietti" },
+  de: { lezione: "Buchen", spettacolo: "Tickets" },
+};
+
+function Row({ e, dark, locale }: { e: Evento; dark: boolean; locale: Locale }) {
+  const d = dateParts(e.start, locale);
   const sub = [formatTime(e.start), e.location].filter(Boolean).join(" · ");
   return (
     <div
@@ -36,7 +41,7 @@ function Row({ e, dark }: { e: Evento; dark: boolean }) {
       <div className="col-span-2 sm:col-span-1 sm:justify-self-end">
         {e.url ? (
           <Button href={e.url} external variant={dark ? "rosso" : "ink"} className="px-4 py-2.5 text-[13px]">
-            {e.tipo === "lezione" ? "Prenota" : "Biglietti"}
+            {etichette[locale][e.tipo]}
           </Button>
         ) : null}
       </div>
@@ -47,10 +52,12 @@ function Row({ e, dark }: { e: Evento; dark: boolean }) {
 export function EventiList({
   eventi,
   dark = false,
+  locale = "it",
   emptyLabel = "Nessuna data in programma al momento. Torna presto, o scrivici.",
 }: {
   eventi: Evento[];
   dark?: boolean;
+  locale?: Locale;
   emptyLabel?: string;
 }) {
   if (eventi.length === 0) {
@@ -68,7 +75,7 @@ export function EventiList({
   return (
     <div>
       {eventi.map((e) => (
-        <Row key={e.id} e={e} dark={dark} />
+        <Row key={e.id} e={e} dark={dark} locale={locale} />
       ))}
     </div>
   );

@@ -1,8 +1,13 @@
 const TZ = "Europe/Berlin";
 
-const dow = new Intl.DateTimeFormat("it-IT", { weekday: "short", timeZone: TZ });
+export type Locale = "it" | "de";
+
+const perLingua = (tag: string) => ({
+  dow: new Intl.DateTimeFormat(tag, { weekday: "short", timeZone: TZ }),
+  mon: new Intl.DateTimeFormat(tag, { month: "short", timeZone: TZ }),
+});
+const formati = { it: perLingua("it-IT"), de: perLingua("de-DE") };
 const day = new Intl.DateTimeFormat("it-IT", { day: "2-digit", timeZone: TZ });
-const mon = new Intl.DateTimeFormat("it-IT", { month: "short", timeZone: TZ });
 const time = new Intl.DateTimeFormat("it-IT", {
   hour: "2-digit",
   minute: "2-digit",
@@ -10,7 +15,8 @@ const time = new Intl.DateTimeFormat("it-IT", {
 });
 
 /** { dow: "dom", day: "28", mon: "set" }, tutto minuscolo senza punto. */
-export function dateParts(d: Date) {
+export function dateParts(d: Date, locale: Locale = "it") {
+  const { dow, mon } = formati[locale];
   return {
     dow: dow.format(d).replace(".", ""),
     day: day.format(d),
