@@ -25,9 +25,16 @@ export const metadata: Metadata = {
     url: "/italienisch-theater-berlin",
     title,
     description,
-    images: [{ url: "/og/home.jpg", width: 1200, height: 675, alt: site.name }],
+    images: [
+      {
+        url: "/og/italienisch.jpg",
+        width: 1200,
+        height: 675,
+        alt: "Italienisch sprechen beim Improtheater in Berlin",
+      },
+    ],
   },
-  twitter: { card: "summary_large_image", images: ["/og/home.jpg"] },
+  twitter: { card: "summary_large_image", images: ["/og/italienisch.jpg"] },
 };
 
 export const revalidate = 3600;
