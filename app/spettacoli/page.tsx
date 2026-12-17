@@ -12,7 +12,7 @@ import { eventLd } from "@/lib/jsonld";
 import { getShows } from "@/lib/spettacoli";
 
 export const metadata: Metadata = {
-  title: "Spettacoli",
+  title: { absolute: "Spettacoli di improvvisazione in italiano a Berlino" },
   description:
     "Spettacoli di improvvisazione teatrale a Berlino, normalmente in italiano. Ogni quarta domenica del mese al teatro Acud, e in altre date su altri palchi.",
   alternates: { canonical: "/spettacoli" },
