@@ -11,7 +11,7 @@ import { courseLd, eventLd } from "@/lib/jsonld";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Corsi",
+  title: { absolute: "Corsi di improvvisazione teatrale a Berlino, in italiano" },
   description:
     "Corsi di improvvisazione teatrale in italiano a Berlino, ogni lunedì e sabato. Puoi provare con una lezione singola a 20 €, senza iscrizione.",
   alternates: { canonical: "/corsi" },

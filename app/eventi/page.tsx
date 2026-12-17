@@ -8,7 +8,7 @@ import { getLezioni, getSpettacoli } from "@/lib/eventi";
 import { eventLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
-  title: "Eventi",
+  title: { absolute: "Prossimi spettacoli e lezioni di impro a Berlino" },
   description:
     "Tutte le date dei nostri spettacoli e delle lezioni aperte di improvvisazione teatrale a Berlino, con i biglietti.",
   alternates: { canonical: "/eventi" },
