@@ -16,16 +16,9 @@ export function Footer() {
             className="h-16 w-auto invert"
           />
           <Link
-            href="/improroscopo"
-            className="kicker mt-5 inline-block text-paper/70 hover:text-paper"
-          >
-            ImprOroscopo
-          </Link>
-          <br />
-          <Link
             href="/italienisch-theater-berlin"
             lang="de"
-            className="kicker mt-3 inline-block text-paper/70 hover:text-paper"
+            className="kicker mt-5 inline-block text-paper/70 hover:text-paper"
           >
             Italienisch sprechen beim Improtheater
           </Link>
