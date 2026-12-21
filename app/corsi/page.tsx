@@ -78,6 +78,9 @@ export default async function CorsiPage() {
             <Button href="#prossime-lezioni" variant="blu">
               Scegli una data
             </Button>
+            <Button href="#corsi-gennaio" variant="ghost">
+              Corsi da gennaio
+            </Button>
             <Button href={site.contact.whatsappUrl} external variant="ghost">
               Scrivici su WhatsApp
             </Button>
@@ -99,8 +102,47 @@ export default async function CorsiPage() {
         Lunedì e sabato · in italiano · nessuna esperienza richiesta
       </MetaBand>
 
+      {/* CORSI DA GENNAIO */}
+      <section id="corsi-gennaio">
+        <Container className="py-16">
+          <SectionHeading color="blu" kicker="Se vuoi continuare">
+            I corsi da gennaio
+          </SectionHeading>
+          <p className="max-w-2xl text-lg">
+            Da gennaio a giugno puoi anche iscriverti a un corso: un incontro a settimana, con un
+            gruppo che resta il più possibile lo stesso e cresce insieme.
+          </p>
+          <dl className="mt-8 border-t-2 border-ink">
+            {corsi.map((corso) => (
+              <div
+                key={corso.livello}
+                className="grid gap-1 border-b-2 border-ink py-5 sm:grid-cols-[210px_1fr] sm:gap-5"
+              >
+                <dt className="font-display font-semibold uppercase tracking-[0.08em]">
+                  {corso.livello}
+                </dt>
+                <dd>
+                  <p className="max-w-2xl">{corso.testo}</p>
+                  <p className="mt-2 text-sm">
+                    {corso.quando} · {corso.dove}
+                  </p>
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-6 max-w-2xl">
+            Per intermedio e avanzato i posti sono su conferma. Scrivici per sapere tutto il resto.
+          </p>
+          <div className="mt-6">
+            <Button href={site.contact.whatsappUrl} external variant="blu">
+              Scrivici su WhatsApp
+            </Button>
+          </div>
+        </Container>
+      </section>
+
       {/* PROSSIME LEZIONI */}
-      <section id="prossime-lezioni" className="border-b-2 border-ink bg-paper-2 py-14">
+      <section id="prossime-lezioni" className="border-y-2 border-ink bg-paper-2 py-14">
         <Container className="grid gap-10 md:grid-cols-[0.8fr_1.2fr] md:items-center">
           <div>
             <p className="kicker mb-4 text-blu">Vieni a provare</p>
@@ -140,43 +182,6 @@ export default async function CorsiPage() {
             qui, quasi senza accorgersene, comincia a colmarle.
           </p>
           <p className="mt-3 max-w-2xl">Ma soprattutto si ride.</p>
-        </div>
-      </Container>
-
-      {/* CORSI DA GENNAIO */}
-      <Container className="pb-16">
-        <SectionHeading color="blu" kicker="Se vuoi continuare">
-          I corsi da gennaio
-        </SectionHeading>
-        <p className="max-w-2xl text-lg">
-          Da gennaio a giugno puoi anche iscriverti a un corso: un incontro a settimana, con un
-          gruppo che resta il più possibile lo stesso e cresce insieme.
-        </p>
-        <dl className="mt-8 border-t-2 border-ink">
-          {corsi.map((corso) => (
-            <div
-              key={corso.livello}
-              className="grid gap-1 border-b-2 border-ink py-5 sm:grid-cols-[210px_1fr] sm:gap-5"
-            >
-              <dt className="font-display font-semibold uppercase tracking-[0.08em]">
-                {corso.livello}
-              </dt>
-              <dd>
-                <p className="max-w-2xl">{corso.testo}</p>
-                <p className="mt-2 text-sm">
-                  {corso.quando} · {corso.dove}
-                </p>
-              </dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-2xl">
-          Per intermedio e avanzato i posti sono su conferma. Scrivici per sapere tutto il resto.
-        </p>
-        <div className="mt-6">
-          <Button href={site.contact.whatsappUrl} external variant="blu">
-            Scrivici su WhatsApp
-          </Button>
         </div>
       </Container>
 
