@@ -211,7 +211,7 @@ export function captionSettimana(
       ? "Il tuo oroscopo completo, segno per segno → berlinoitalia.com/improroscopo (link in bio)"
       : "Il tuo oroscopo completo, segno per segno → https://www.berlinoitalia.com/improroscopo",
     "",
-    "Corsi di improvvisazione teatrale in italiano a Berlino, ogni lunedì e sabato. Si può venire anche a una lezione singola, senza iscrizione.",
+    "Corsi di improvvisazione teatrale in italiano a Berlino, ogni lunedì e sabato. Non serve nessuna esperienza.",
     "",
     "#improvvisazione #improv #teatro #oroscopo #segnizodiacali #berlino #italianiaberlino #berlinoitalia #scuoladiteatro #improvcomedy #teatroinitaliano #comicità",
   ].join("\n");

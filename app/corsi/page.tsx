@@ -10,11 +10,31 @@ import { getLezioni } from "@/lib/eventi";
 import { courseLd, eventLd } from "@/lib/jsonld";
 import { site } from "@/lib/site";
 
+const title = "Corsi di improvvisazione teatrale a Berlino, in italiano";
+const description =
+  "Corsi di improvvisazione teatrale in italiano a Berlino, ogni lunedì e sabato. Non serve esperienza: vieni a provare.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Corsi di improvvisazione teatrale a Berlino, in italiano" },
-  description:
-    "Corsi di improvvisazione teatrale in italiano a Berlino, ogni lunedì e sabato. Puoi provare con una lezione singola a 20 €, senza iscrizione.",
+  title: { absolute: title },
+  description,
   alternates: { canonical: "/corsi" },
+  openGraph: {
+    type: "website",
+    siteName: site.name,
+    locale: site.locale,
+    url: "/corsi",
+    title,
+    description,
+    images: [
+      {
+        url: "/og/corsi.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Corsi di improvvisazione in italiano a Berlino",
+      },
+    ],
+  },
+  twitter: { card: "summary_large_image", images: ["/og/corsi.jpg"] },
 };
 
 export const revalidate = 3600;
@@ -44,7 +64,7 @@ const corsi = [
   {
     livello: "Allenamento",
     testo:
-      "Il sabato pomeriggio per tenersi in esercizio. Si può venire anche a un singolo incontro.",
+      "Il sabato pomeriggio per tenersi in esercizio.",
     quando: "Sabato 14:00 – 17:00",
     dove: `${site.venues.corsiSab.name}, ${site.venues.corsiSab.address}`,
   },
@@ -67,8 +87,7 @@ export default async function CorsiPage() {
             una <span className="text-blu">lezione</span>
           </h1>
           <p className="mt-7 max-w-lg text-lg">
-            Puoi venire a una lezione singola, senza iscriverti a un corso. Costa 20 €, si
-            prenota online e non ti impegna a continuare.
+            Vieni a provare: si prenota online e non ti impegna a continuare.
           </p>
           <p className="mt-4 max-w-lg text-lg">
             Non devi saper recitare e non devi essere madrelingua: basta parlare italiano e
@@ -193,9 +212,6 @@ export default async function CorsiPage() {
             Lunedì
             <br />e sabato
           </h2>
-          <p className="mt-4 max-w-[34ch]">
-            È sempre possibile partecipare a una singola lezione, senza iscrizione.
-          </p>
         </div>
         <dl className="border-t-2 border-ink">
           <div className="grid gap-1 border-b-2 border-ink py-4 sm:grid-cols-[210px_1fr] sm:gap-5">

@@ -42,13 +42,6 @@ export const courseLd = {
   courseMode: "onsite",
   availableLanguage: "Italian",
   educationalLevel: "Beginner",
-  offers: {
-    "@type": "Offer",
-    category: "Drop-in",
-    price: "20",
-    priceCurrency: "EUR",
-    availability: "https://schema.org/InStock",
-  },
 };
 
 export function showLd(show: Show) {

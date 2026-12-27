@@ -6,7 +6,7 @@ export const site = {
   name: "Berlino Italia Improv",
   url: "https://www.berlinoitalia.com",
   description:
-    "Corsi e spettacoli di improvvisazione teatrale in italiano a Berlino. Non devi saper recitare: puoi cominciare da una lezione singola.",
+    "Corsi e spettacoli di improvvisazione teatrale in italiano a Berlino. Non devi saper recitare: puoi cominciare da zero.",
   locale: "it_IT",
   payoff: "Improvvisazione · Teatro · Gioco · Ascolto · Presenza",
 
