@@ -38,8 +38,8 @@ export const site = {
       address: "Elsenstraße 88, 12435 Berlin",
     },
     corsiSab: {
-      name: "TheaterHaus Mitte",
-      address: "Wallstraße 32, 10179 Berlin",
+      name: "VikiHaus",
+      address: "Wattstraße 5, 13355 Berlin",
     },
   },
 
