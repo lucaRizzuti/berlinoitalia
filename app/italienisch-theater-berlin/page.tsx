@@ -12,7 +12,7 @@ import { site } from "@/lib/site";
 
 const title = "Italienisch sprechen beim Improtheater in Berlin";
 const description =
-  "Italienisch sprechen und dabei Theater spielen: Improtheater auf Italienisch in Berlin, montags und samstags. Probestunde für 20 €, ohne Anmeldung zum Kurs.";
+  "Italienisch sprechen und dabei Theater spielen: Improtheater auf Italienisch in Berlin, montags und samstags. Ohne Theatererfahrung.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -54,7 +54,7 @@ const domande = [
   },
   {
     d: "Muss ich mich für einen Kurs anmelden?",
-    r: "Nein. Du kannst eine einzelne Stunde für 20 € online buchen und danach in Ruhe entscheiden.",
+    r: "Nein. Du kannst erst einmal eine Stunde online buchen und danach in Ruhe entscheiden.",
   },
 ];
 
@@ -79,7 +79,7 @@ export default async function ItalienischTheaterPage() {
           </p>
           <p className="mt-4 max-w-lg text-lg">
             Du brauchst keine Theatererfahrung, und Italienisch muss nicht deine Muttersprache
-            sein. Komm einfach zu einer Probestunde für 20 €.
+            sein. Komm einfach zu einer Probestunde.
           </p>
           <div className="mt-8 flex flex-wrap gap-3.5">
             <Button href="#termine" variant="blu">
@@ -175,7 +175,6 @@ export default async function ItalienischTheaterPage() {
               d: `14:00 – 17:00 Uhr · ${site.venues.corsiSab.name} · ${site.venues.corsiSab.address}`,
             },
             { t: "Sprache", d: "Italienisch" },
-            { t: "Preis", d: "20 € für eine einzelne Stunde" },
           ].map((r) => (
             <div
               key={r.t}

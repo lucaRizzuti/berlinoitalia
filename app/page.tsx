@@ -30,7 +30,7 @@ const quickLinks = [
     href: "/corsi",
     accent: "bg-blu",
     go: "text-blu",
-    text: "Ogni lunedì e sabato. Puoi venire anche a una lezione singola da 20 €, senza iscriverti.",
+    text: "Ogni lunedì e sabato, in italiano. Non serve nessuna esperienza.",
     cta: "Vai ai corsi →",
   },
   {
@@ -151,7 +151,7 @@ export default async function HomePage() {
           </h1>
           <p className="mt-7 max-w-md text-lg">
             Corsi e spettacoli di improvvisazione <strong>in italiano a Berlino</strong>. Non
-            devi saper recitare: puoi cominciare da una lezione singola.
+            devi saper recitare: puoi cominciare da zero.
           </p>
           <div className="mt-8 flex flex-wrap gap-3.5">
             <Button href="/corsi" variant="blu">
