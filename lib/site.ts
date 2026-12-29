@@ -49,6 +49,10 @@ export const site = {
   },
 } as const;
 
+/** Link a WhatsApp con un messaggio già scritto. */
+export const whatsappLink = (testo: string) =>
+  `https://wa.me/${site.contact.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(testo)}`;
+
 export type NavItem = { label: string; href: string; accent?: "rosso" | "blu" | "verde" };
 
 export const nav: NavItem[] = [
